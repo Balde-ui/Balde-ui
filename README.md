@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="README.fr.md">Français</a>
+  <b>English</b> · <a href="https://github.com/Balde-ui/Balde-ui/blob/main/README.fr.md">Français</a>
 </p>
 
 ---
